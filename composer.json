@@ -1,7 +1,7 @@
 {
-    "name": "horde/kolab-webmail",
+    "name": "horde/horde groupware kolab edition",
     "description": "Horde Groupware Kolab Edition",
-    "type": "project",
+    "type": "horde-application",
     "homepage": "https://www.horde.org",
     "license": "GPL-2.0",
     "authors": [
@@ -11,42 +11,54 @@
             "role": "lead"
         }
     ],
-    "version": "4.0.0alpha1",
-    "time": "2017-11-11",
+    "time": "2026-12-19",
     "repositories": [
         {
-            "type": "pear",
-            "url": "https://pear.horde.org"
+            "url": "https://pear.php.net",
+            "type": "pear"
         }
     ],
     "require": {
+        "horde/horde-installer-plugin": "^3 || ^2",
         "php": "^5.2",
-        "pear-pear.horde.org/groupware": "*",
-        "pear-pear.horde.org/webmail": "*",
-        "pear-pear.horde.org/content": "^1",
-        "pear-pear.horde.org/horde": "^4.0.7",
-        "pear-pear.horde.org/imp": "^5.0.8",
-        "pear-pear.horde.org/ingo": "^2.0.3",
-        "pear-pear.horde.org/kronolith": "^3.0.5",
-        "pear-pear.horde.org/mnemo": "^3.0.1",
-        "pear-pear.horde.org/nag": "^3.0.2",
-        "pear-pear.horde.org/timeobjects": "^1.0.1",
-        "pear-pear.horde.org/turba": "^3.0.4",
-        "pear-pear.horde.org/Horde_Kolab_Server": "^1",
-        "pear-pear.horde.org/Horde_Kolab_Session": "^1",
-        "pear-pear.horde.org/Horde_Kolab_Storage": "^1",
-        "pear-pear.horde.org/Horde_Ldap": "^1",
+        "horde/groupware": "*",
+        "horde/webmail": "*",
+        "horde/content": "^1",
+        "horde/horde": "^4.0.7",
+        "horde/imp": "^5.0.8",
+        "horde/ingo": "^2.0.3",
+        "horde/kronolith": "^3.0.5",
+        "horde/mnemo": "^3.0.1",
+        "horde/nag": "^3.0.2",
+        "horde/timeobjects": "^1.0.1",
+        "horde/turba": "^3.0.4",
+        "horde/kolab_server": "^1",
+        "horde/kolab_session": "^1",
+        "horde/kolab_storage": "^1",
+        "horde/ldap": "^1",
         "pear-pear.php.net/Net_SMTP": "^1.6",
         "pear-pear.php.net/Net_Sieve": "*",
         "pear-pear.php.net/Auth_SASL": "*"
     },
-    "replace": {
-        "pear-pear.horde.org/kolab_webmail": "4.*",
-        "pear-horde/kolab_webmail": "4.*"
-    },
+    "require-dev": {},
+    "suggest": {},
     "autoload": {
         "psr-0": {
-            "Horde": "lib/"
+            "Horde Groupware Kolab Edition": "lib/"
+        }
+    },
+    "autoload-dev": {},
+    "bin": [
+        "bin/kolab-webmail-install"
+    ],
+    "config": {
+        "allow-plugins": {
+            "horde/horde-installer-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_1": "4.x-dev"
         }
     }
 }
